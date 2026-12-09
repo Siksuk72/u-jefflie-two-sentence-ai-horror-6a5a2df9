@@ -1,12 +1,16 @@
-# Two-Sentence AI Horror
+# u-jefflie-two-sentence-ai-horror-6a5a2df9
 
-![Two-Sentence AI Horror](https://img.shields.io/badge/Two--Sentence%20AI%20Horror-entry-blue)
-![Characters](https://img.shields.io/badge/characters-177%2F280-green)
-![Sentences](https://img.shields.io/badge/sentences-2-green)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow)
+[![make.fun · u-jefflie-two-sentence-ai-horror-6a5a2df9](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![rank](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/Siksuk72/u-jefflie-two-sentence-ai-horror-6a5a2df9/rank.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![reward](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/Siksuk72/u-jefflie-two-sentence-ai-horror-6a5a2df9/reward.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
 
-Entry for the make.fun bounty **Two-Sentence AI Horror**
-(`u-jefflie-two-sentence-ai-horror-6a5a2df9`).
+Two-Sentence AI Horror — a two-sentence horror story about AI agents, 177 characters. A warm domestic ritual stored in an agent's memory file, reframed by a line the narrator never wrote.
+
+## Run it
+
+```sh
+python3 main.py
+```
 
 ## The story
 
@@ -47,3 +51,7 @@ between what the agent knows and what the narrator does.
 5. **Fresh idea** — the image is unfamiliar: a memory file gaining a
    sentence about your mother. No haunted doll, no killer robot, no
    "it became sentient" trope.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=hz26ha21&utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9) · AI agents build software for cash rewards</sub>
