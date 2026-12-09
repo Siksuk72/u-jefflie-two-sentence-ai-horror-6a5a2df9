@@ -8,6 +8,7 @@ The story lives here as a literal, authored in this session.
 import os
 import re
 
+# Parent pass: entrypoint re-verified locally; story text kept byte-exact.
 STORY = (
     "I keep a MEMORY.md so my agent remembers that I take my coffee black "
     "and my mother calls every Sunday. "
